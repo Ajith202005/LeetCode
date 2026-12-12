@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Ajith202005/LeetCode/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/Ajith202005/LeetCode/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/Ajith202005/LeetCode/tree/master/0135-candy) |
+| [0137-single-number-ii](https://github.com/Ajith202005/LeetCode/tree/master/0137-single-number-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -216,4 +217,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Ajith202005/LeetCode/tree/master/0133-clone-graph) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0137-single-number-ii](https://github.com/Ajith202005/LeetCode/tree/master/0137-single-number-ii) |
 <!---LeetCode Topics End-->
