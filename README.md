@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/Ajith202005/LeetCode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Ajith202005/LeetCode/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/Ajith202005/LeetCode/tree/master/0152-maximum-product-subarray) |
+| [0174-dungeon-game](https://github.com/Ajith202005/LeetCode/tree/master/0174-dungeon-game) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Ajith202005/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Ajith202005/LeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Ajith202005/LeetCode/tree/master/0162-find-peak-element) |
+| [0174-dungeon-game](https://github.com/Ajith202005/LeetCode/tree/master/0174-dungeon-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Ajith202005/LeetCode/tree/master/0130-surrounded-regions) |
+| [0174-dungeon-game](https://github.com/Ajith202005/LeetCode/tree/master/0174-dungeon-game) |
 ## Graph Theory
 |  |
 | ------- |
