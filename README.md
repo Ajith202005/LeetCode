@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ajith202005/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Ajith202005/LeetCode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/Ajith202005/LeetCode/tree/master/0148-sort-list) |
+| [0191-number-of-1-bits](https://github.com/Ajith202005/LeetCode/tree/master/0191-number-of-1-bits) |
 ## Linked List
 |  |
 | ------- |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Ajith202005/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Ajith202005/LeetCode/tree/master/0137-single-number-ii) |
+| [0191-number-of-1-bits](https://github.com/Ajith202005/LeetCode/tree/master/0191-number-of-1-bits) |
 ## Trie
 |  |
 | ------- |
