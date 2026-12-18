@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/Ajith202005/LeetCode/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/Ajith202005/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/Ajith202005/LeetCode/tree/master/0174-dungeon-game) |
+| [0198-house-robber](https://github.com/Ajith202005/LeetCode/tree/master/0198-house-robber) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Ajith202005/LeetCode/tree/master/0162-find-peak-element) |
 | [0174-dungeon-game](https://github.com/Ajith202005/LeetCode/tree/master/0174-dungeon-game) |
 | [0179-largest-number](https://github.com/Ajith202005/LeetCode/tree/master/0179-largest-number) |
+| [0198-house-robber](https://github.com/Ajith202005/LeetCode/tree/master/0198-house-robber) |
 ## Hash Table
 |  |
 | ------- |
